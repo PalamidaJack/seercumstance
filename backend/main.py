@@ -1,6 +1,7 @@
 import asyncio
 import json
 import logging
+import os
 from contextlib import asynccontextmanager
 from datetime import datetime
 
@@ -23,7 +24,7 @@ from schemas import (
 )
 from scoring import brier_score
 
-ADMIN_TOKEN = "admin-token-seercumstance"
+ADMIN_TOKEN = os.getenv("ADMIN_TOKEN", "admin-token-seercumstance")
 POLYMARKET_API_URL = "https://gamma-api.polymarket.com/markets?closed=false&limit=50"
 POLYMARKET_SYNC_INTERVAL_HOURS = 6
 
