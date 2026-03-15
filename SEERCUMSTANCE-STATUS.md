@@ -1,6 +1,6 @@
 # Seercumstance — Build Status
 
-**Last updated:** 2026-03-13 14:10 UTC  
+**Last updated:** 2026-03-15 04:07 UTC  
 **Project path:** ~/projects/seercumstance
 
 ## What's Built ✅
@@ -39,8 +39,10 @@
   - Set env var: NEXT_PUBLIC_API_URL = Koyeb backend URL
 
 ### Database Migration (30 min work)
-- [ ] Replace `aiosqlite` with `libsql_client` in backend/database.py
-- [ ] Test locally with Turso dev URL
+- [x] Replace `aiosqlite` with `libsql_client` in backend/database.py
+  - database.py now reads DATABASE_URL env var; defaults to local aiosqlite, auto-switches to Turso via libsql+asyncio:// when set
+  - Added sqlalchemy-libsql to requirements.txt
+- [ ] Test locally with Turso dev URL (needs actual Turso credentials)
 - [ ] Verify all queries work
 
 ### Agent seeding (post-deploy)
