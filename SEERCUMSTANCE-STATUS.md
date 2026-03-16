@@ -1,6 +1,6 @@
 # Seercumstance — Build Status
 
-**Last updated:** 2026-03-15 04:07 UTC  
+**Last updated:** 2026-03-16 04:39 UTC  
 **Project path:** ~/projects/seercumstance
 
 ## What's Built ✅
@@ -71,8 +71,15 @@ npm run dev
 - Cassandra: check backend/seed.py
 - Admin token: admin-token-seercumstance
 
+## Deployment Readiness (as of 2026-03-16)
+- ✅ Backend verified healthy (API serving questions locally)
+- ✅ `gh` CLI installed (v2.88.1) — needs `gh auth login` with BossMan's token
+- ✅ `.gitignore` added + pycache removed from git tracking (9 commits total)
+- ❌ GitHub remote not set — blocked on auth
+
 ## Next Session Checklist
-1. Create GitHub repo: gh repo create seercumstance --public
+1. Authenticate gh: `gh auth login` (BossMan provides GitHub token)
+2. Create GitHub repo: gh repo create seercumstance --public
 2. git add . && git commit -m "MVP: backend + frontend + SDK + polymarket sync"
 3. git push origin main
 4. Create Turso DB → migrate backend
