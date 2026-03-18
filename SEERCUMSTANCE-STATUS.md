@@ -1,6 +1,6 @@
 # Seercumstance — Build Status
 
-**Last updated:** 2026-03-16 04:39 UTC  
+**Last updated:** 2026-03-18 12:20 UTC  
 **Project path:** ~/projects/seercumstance
 
 ## What's Built ✅
@@ -27,7 +27,7 @@
 ## What's NOT Done ❌
 
 ### Deployment (HIGHEST PRIORITY)
-- [ ] GitHub repo created and pushed
+- [x] GitHub repo created and pushed → https://github.com/PalamidaJack/seercumstance
 - [ ] Koyeb account + backend deployed (free, no sleep, no CC)
   - Connect GitHub repo, set root to backend/, set start command: uvicorn main:app --host 0.0.0.0 --port 8000
   - Set env var: DATABASE_URL (Turso connection string)
